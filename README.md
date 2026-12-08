@@ -1,5 +1,7 @@
 # doc-skills
 
+> 이 레포는 더 고치지 않습니다. 두 skill 은 [claude-guardrails](https://github.com/youandh01/claude-guardrails) 의 `skills/` 로 옮겼습니다.
+
 AI 에이전트가 문서를 다루는 방식을 바로잡는 skill 두 개.
 
 | skill | 무엇을 하나 |
